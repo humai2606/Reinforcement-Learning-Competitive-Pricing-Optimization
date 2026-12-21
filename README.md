@@ -5,8 +5,6 @@ This project focuses on optimizing delivery fee strategies for two competing foo
 
 The system simulates a competitive market where both platforms select delivery fees, influence customer demand, and maximize their profits through repeated interactions.
 
-##Dataset
-"D:\machine learning skill\Price Comparision Using Reinforcement\Zomato Vs Swiggy Cleaned.csv"
 ## Objectives
 - Define two competing food delivery platforms.
 - Identify possible delivery fee actions for both platforms.
